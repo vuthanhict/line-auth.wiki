@@ -41,3 +41,8 @@ Example authorization request
 **code** : Authorization code used to get an access token. Valid for 10 minutes. This authorization code can only be used once.
 
 **state**: `state` parameter included in the authorization URL of original request. Your application should verify that this value matches the one in the original request.
+
+
+**Getting an access token**
+
+Using function `lineToken(String pCode, String pState)`
